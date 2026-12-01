@@ -1,0 +1,15 @@
+repositories:
+  - owner: apache
+    name: airflow
+
+  - owner: apache
+    name: spark
+
+  - owner: pandas-dev
+    name: pandas
+
+  - owner: dbt-labs
+    name: dbt
+
+  - owner: duckdb
+    name: duckdb
