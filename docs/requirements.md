@@ -27,7 +27,7 @@ The primary objectives are to:
 - apache/airflow
 - apache/spark
 - pandas-dev/pandas
-- dbt-labs/dbt-core
+- dbt-labs/dbt
 - duckdb/duckdb
 
 **Data to be collected:**
