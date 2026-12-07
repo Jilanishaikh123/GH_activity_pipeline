@@ -1,0 +1,21 @@
+{
+  "name": "GH_activity_pipeline Development",
+  "build": {
+    "dockerfile": "../docker/Dockerfile",
+    "context": ".."
+  },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/home/hadoop/workspace,type=bind",
+  "workspaceFolder": "/home/hadoop/workspace",
+  "remoteUser": "hadoop",
+  "containerEnv": {
+    "PYTHONPATH": "/home/hadoop/workspace/src"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-python.vscode-pylance"],
+      "settings": {
+        "python.analysis.extraPaths": ["/home/hadoop/workspace/src"]
+      }
+    }
+  }
+}
